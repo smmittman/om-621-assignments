@@ -40,4 +40,4 @@ A core component of **Assignment 1** was shaping the analytical findings into a 
 | **3. Influencing Factors** | Weather & condition impacts | Comparison charts / Power BI views | How external conditions shift rental behavior |
 | **4. Operational Implications** | Recommendations & next steps | Summary visual / callout frame | Practical actions to improve readiness and service |
 
-* **Presentation Slides:** <slides/Seoul bike rental demand planning.pdf>
+* **Presentation Slides:** [Seoul bike rental demand planning](slides/Seoul%20bike%20rental%20demand%20planning.pdf)
