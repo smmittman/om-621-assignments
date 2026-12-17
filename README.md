@@ -41,3 +41,4 @@ A core component of **Assignment 1** was shaping the analytical findings into a 
 | **4. Operational Implications** | Recommendations & next steps | Summary visual / callout frame | Practical actions to improve readiness and service |
 
 * **Presentation Slides:** [Seoul bike rental demand planning](slides/Seoul%20bike%20rental%20demand%20planning.pptx)
+* **Power BI Dashboard:** [Seoul Rental Power BI Dashboard](pbi/Seoul_Rental.pbix)
