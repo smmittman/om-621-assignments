@@ -1,14 +1,16 @@
-# OM 621: Supply Chain Analytics — Seoul Bike Sharing Analysis
+# OM 621: Advanced Visual Analytics — Seoul Bike Sharing Analysis
 
 ## Executive Summary
-This repository documents my work for **OM 621 (Supply Chain Analytics)** in the Master of Science in Supply Chain Analytics program at California State University San Marcos (CSUSM). Rather than treating bike-share demand and operational performance as isolated numbers, these assignments approach urban mobility and fleet operations as a data-driven supply chain problem—examining demand patterns, weather and seasonal drivers, availability bottlenecks, and operational decision-making.
 
-To make the analysis clear, practical, and easy to explore, this project combines **storytelling narratives**, a **Python Notebook** workflow for data cleaning, exploratory analysis, and visualization, and **Power BI Dashboard** demos for interactive exploration. Visitors can browse the repository folders to inspect the underlying [data](data/), reproducible code in [notebook/](notebook/), exported charts in [plots/](plots/), and dashboard files in [pbi/](pbi/).
+This repository documents coursework for **OM 621 (Advanced Visual Analytics)** in the Master of Science in Supply Chain Analytics program at California State University San Marcos (CSUSM). Rather than treating bike-share demand and operational performance as isolated numbers, this project approaches urban mobility and fleet operations as a data-driven supply chain problem—examining demand patterns, weather and seasonal factors, availability bottlenecks, and operational decision-making.
+
+To make the analysis clear, practical, and easy to explore, this project combines **storytelling narratives**, a **Python Notebook** workflow for data cleaning, exploratory analysis, and visualization, as well as **Power BI Dashboard** demos for interactive exploration. Visitors can browse the repository folders to inspect the underlying [data/](data/), reproducible code in [notebook/](notebook/), exported charts in [plots/](plots/), and dashboard files in [pbi/](pbi/).
 
 ---
 
 ## Assignments Overview, Findings & Accomplishments
-Across OM 621, I built an end-to-end analytical workflow moving from raw data exploration to executive storytelling and interactive reporting:
+
+Throughout this project, the analysis followed an end-to-end workflow moving from raw data exploration to executive storytelling and interactive reporting:
 
 * **Data & Exploratory Analysis (Python Notebook):** Cleaned and analyzed Seoul bike-sharing demand data to uncover how time of day, day of week, seasonality, and weather conditions shape rental volume and fleet utilization.
 * **Visual Storytelling (Plots & Power BI):** Translated analytical findings into clear charts (`plots/`) and interactive Power BI views (`pbi/`) so stakeholders can spot peak demand windows, compare operating conditions, and evaluate capacity needs.
