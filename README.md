@@ -6,6 +6,7 @@ This repository documents coursework for **OM 621 (Advanced Visual Analytics)** 
 
 To make the analysis clear, practical, and easy to explore, this project combines **storytelling narratives**, a **Python Notebook** workflow for data cleaning, exploratory analysis, and visualization, as well as **Power BI Dashboard** demos for interactive exploration. Visitors can browse the repository folders to inspect the underlying [data/](data/), reproducible code in [notebook/](notebook/), exported charts in [plots/](plots/), and dashboard files in [pbi/](pbi/).
 
+<img src="plots/Screenshot%202026-12-17%20135830.png" alt="Hourly Bike Rentals on Holidays and Nonholidays" width="550" />
 ---
 
 ## Assignments Overview, Findings & Accomplishments
@@ -17,6 +18,7 @@ Throughout this project, the analysis followed an end-to-end workflow moving fro
 * **Key Findings & Takeaways:**
   * Demand fluctuates sharply across commuter peaks, seasonal shifts, and weather conditions, underscoring the need for flexible fleet positioning and proactive availability planning.
   * Pairing statistical/exploratory notebook analysis with an interactive dashboard bridges technical detail and fast decision support.
+<img src="plots/Screenshot%202026-12-17%20140404.png" alt="Seoul Bike Sharing Power BI Dashboard View" width="550" />
 
 ### Repository Structure
 * `data/` — Source and processed datasets used for analysis.
