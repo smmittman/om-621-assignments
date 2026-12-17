@@ -34,11 +34,12 @@ A core component of **Assignment 1** was shaping the analytical findings into a 
 
 ### Storyboard Breakdown
 | Scene | Focus | Visual | Key Message |
-| :--- | :--- | :--- | :--- |
-| **1. Hook & Context** | System overview & operational stakes | Title / context slide & overview visual | Why demand variability matters for fleet availability |
-| **2. Demand Patterns** | Temporal & seasonal rental trends | Time-series / hourly & seasonal charts | When demand surges and eases across operating cycles |
-| **3. Influencing Factors** | Weather & condition impacts | Comparison charts / Power BI views | How external conditions shift rental behavior |
-| **4. Operational Implications** | Recommendations & next steps | Summary visual / callout frame | Practical actions to improve readiness and service |
+| ----- | ----- | ----- | ----- |
+| Hook & Context | System overview & operational stakes | Title & context slides | Why demand variability matters for bike availability and fleet planning |
+| Demand Patterns | Temporal & seasonal rental trends | Hourly, day-of-week, & seasonal charts (`plots/`) | When rental demand peaks and eases across daily and seasonal cycles |
+| Influencing Factors | Weather & condition impacts | Condition comparison charts & Power BI views (`pbi/`) | How weather and operating conditions shift rental volume |
+| Operational Implications | Recommendations & next steps | Summary & action callout slides | Practical steps to improve readiness, rebalancing, and service |
 
 * **Presentation Slides:** [Seoul bike rental demand planning](slides/Seoul%20bike%20rental%20demand%20planning.pptx)
 * **Power BI Dashboard:** [Seoul Rental Power BI Dashboard](pbi/Seoul_Rental.pbix)
+* *Note: GitHub opens `.pptx` and `.pbix` files on a file metadata/download page rather than rendering them inline; you can download them directly or browse exported visuals in `plots/`.*
